@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "music-app-new",
+    "scheme": "musicapp", // Scheme tùy chọn, dùng cho redirect URI
     "slug": "music-app-new",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -25,6 +26,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser"
+    ]
   }
 }
